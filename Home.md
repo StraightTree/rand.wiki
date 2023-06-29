@@ -10,3 +10,5 @@ Furthermore, I also like to randomly pick the location for my lunch which also c
 
 ## Collaboration
 If you want to collaborate or have some feature ideas, either contact me, or just open a pull-request with the desired changes.
+
+> Note: To make it easier for collaborators, a uniform notation should be used. Therefore, the the [Google Style Guide for C++](https://google.github.io/styleguide/cppguide.html#File_Names) must be followed!

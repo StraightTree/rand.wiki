@@ -18,6 +18,7 @@ Here is an overview of currently available and potential future features:
 | `-r`  | `-random`   | Generates a random number. Additional parameter can specify upper- and lower-bound     | :full_moon: | `v1.0.0` |      |
 | `-s`  | `-string`   | Generates a random string. Additional parameter can tail which character set gets used | :full_moon: | `v1.0.0` |      |
 | `-l`  | `-length`   | Specifies the exact length of the generated string                                     | :full_moon: | `v1.0.0` |      |
+| `-n`  | `-numerous` | Creates multiple outputs with the previously specified action.                         | :full_moon: | `v1.0.1` |      |
 | `-c`  | `-choose`   | Chooses one or more items from a given list of items                                   | :new_moon:  |          |      |
 | `-g`  | `-group`    | Groups a list of items in same-sized groups                                            | :new_moon:  |          |      |
 | `-p`  | `-permute`  | Generates a random permutation of a given list of items                                | :new_moon:  |          |      |
